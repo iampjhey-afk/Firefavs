@@ -1,0 +1,29 @@
+https://go.aftvnews.com/5531853 INSTALL - Electric Eel ARM32 (5531853; updater)
+https://go.aftvnews.com/6366500 INSTALL - TizenTube Cobalt (6366500)
+https://github.com/reisxd/TizenTubeCobalt/releases/download/v2.0.3/cobalt-arm.apk INSTALL - TizenTube Cobalt 2.0.3 ARM32 (latest)
+https://github.com/reisxd/TizenTubeCobalt/releases/download/v1.0.8/cobalt-arm.apk INSTALL - TizenTube Cobalt 1.0.8 ARM32 (older engine test)
+https://github.com/reisxd/TizenTubeCobalt/releases/download/v2.0.2/cobalt-arm.apk INSTALL - TizenTube Cobalt 2.0.2 ARM32 (alternate)
+https://github.com/yuliskov/SmartTube/releases/download/latest/smarttube_stable.apk INSTALL - SmartTube Stable (28544)
+https://github.com/yuliskov/SmartTube/releases/download/latest/smarttube_beta.apk INSTALL - SmartTube Beta (79015)
+https://mirrors.kodi.tv/releases/android/arm/kodi-21.3-Omega-armeabi-v7a.apk INSTALL - Kodi 21.3 ARM32
+https://dl.strem.io/android/v1.10.4-androidTV/com.stremio.one-1.10.4-31048580-armeabi-v7a.apk INSTALL - Stremio TV 1.10.4 ARM32
+https://firestickhacks.com/downloads/ FireStickHacks Download Page (730116)
+https://github.com/austinauyeung/C9/releases Releases · austinauyeung/C9
+https://github.com/RikkaApps/Shizuku/releases Releases · RikkaApps/Shizuku
+https://folderv.com/ FV File Explorer
+https://www.stremio.com/ Stremio - Freedom to Stream
+https://www.reddit.com/r/Stremio/comments/db9qmn/what_is_pimpmystremio_xpost_from_rstremioaddons/?solution=a3b64254dff8d75fa3b64254dff8d75f&js_challenge=1&jsc_token=2824be10929bdc604753c70a67a1c331427a7d6d6cfe8ec5aa3799da5d64f1e5&jsc_orig_r= What is PimpMyStremio? (x-post from r/StremioAddons) : r/Stremio
+https://gist.github.com/sleeyax/e9635eb352a4fcdf94194f763d743689 PimpMyStremio on Android guide · GitHub
+https://gist.github.com/sleeyax/e9635eb352a4fcdf94194f763d743689 PimpMyStremio on Android guide
+https://www.reddit.com/r/StremioAddons/ Stremio Addons
+https://github.com/compassstremio/Compass GitHub - compassstremio/Compass: https://compass.sarl/ · GitHub
+https://www.themoviedb.org/settings/api Invalid Permissions — The Movie Database (TMDB)
+https://github.com/cygnusx-1-org/electriceel/releases/latest Electric Eel - Latest Release
+https://github.com/reisxd/TizenTubeCobalt/releases/latest TizenTube Cobalt - Fire TV Latest Release
+https://github.com/yuliskov/SmartTube/releases SmartTube - Stable and Beta Releases
+https://kodi.tv/download/android/ Kodi - Official Android Downloads
+https://github.com/nova-video-player/aos-AVP/releases Nova Video Player - Releases
+https://apps.emby.media/emby-for-fire-tv.html Emby - Fire TV
+https://github.com/emanuele-f/PCAPdroid/releases PCAPdroid - Network Traffic Monitor
+https://github.com/muntashirakon/AppManager/releases App Manager - Package and Permission Inspection
+
